@@ -2,7 +2,7 @@
 name = "stream_autodj"
 version = "0.1.0"
 authors = ["Carson McManus <carson.mcmanus1@gmail.com>"]
-edition = "2018"
+edition = "2021"
 description = "This is the program I use to play background music on my streams"
 readme = "README.md"
 repository = "https://github.com/dyc3/stream-autodj"
@@ -10,13 +10,13 @@ license = "GPL-3.0-only"
 publish = false
 
 [dependencies]
-regex = "1"
-lazy_static = "1"
-clap = "2.33"
-rodio = "0.11.0"
-rand = "0.7.3"
-proptest = "0.10.0"
-zip = "0.5.6"
+clap = { version = "4.5.47", features = ["derive"] }
+rodio = "0.21.1"
+rand = "0.8.5"
+regex = "1.11.2"
+proptest = "1.7.0"
+zip = "4.6.0"
+once_cell = "1.21.3"
 
 [profile.dev.package."*"]
 opt-level = 2
